@@ -1,4 +1,4 @@
-![image](https://github.com/vinayphopare/Lexical-Analyser-C/blob/main/Gemini_Generated_Image_500b816274fa776f%20(1).png?raw=true)
+![Lexical Analyser in C](banner.png)
 # 🔍 Lexical Analyser in C
 
 ## 📌 Overview
@@ -7,7 +7,7 @@ The Lexical Analyser is a modular command-line application developed in C that r
 
 ## ✨ Features
 
-### 1. 🛡️ Input Validation
+### 1. 🔹 Input Validation
 - Validates command-line arguments (`argc == 2`).
 - Accepts only files with the `.c` extension.
 - Displays usage instructions for invalid arguments and handles file-opening errors.
@@ -39,10 +39,10 @@ Reports potential syntax and structural issues after tokenization:
 ```text
 Lexical-Analyser/
 │
-├── main.c              # Entry point and argument validation
-├── analyser.h          # Constants, structures, enums and prototypes
-├── analyser.c          # Tokenization and diagnostic implementation
-└── test_program.c      # Sample C program for testing
+├── main.c            # Entry point and argument validation
+├── analyser.h        # Constants, structures, enums and prototypes
+├── analyser.c        # Tokenization and diagnostic implementation
+└── test_program.c    # Sample C program for testing
 ```
 
 ## ⚙️ Build and Execution
@@ -72,8 +72,3 @@ The provided `test_program.c` contains an intentional missing semicolon to demon
 ## 🎯 Project Objective
 
 To understand the fundamentals of compiler design by implementing a basic lexical analyser that scans C source code, recognizes different token categories, and detects common syntax and structural anomalies.
-
-> **Note:** This project performs basic lexical analysis and static diagnostic checks. It is not a complete C compiler and does not detect every possible syntax or semantic error.
-
----
-⭐ Developed as a practical implementation of compiler design fundamentals using C.
