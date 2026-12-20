@@ -1,4 +1,3 @@
-![Lexical Analyser in C](banner.png)
 # 🔍 Lexical Analyser in C
 
 ## 📌 Overview
@@ -39,10 +38,10 @@ Reports potential syntax and structural issues after tokenization:
 ```text
 Lexical-Analyser/
 │
-├── main.c            # Entry point and argument validation
-├── analyser.h        # Constants, structures, enums and prototypes
-├── analyser.c        # Tokenization and diagnostic implementation
-└── test_program.c    # Sample C program for testing
+├── main.c        # Entry point and argument validation
+├── analyser.h    # Constants, structures, enums and prototypes
+├── analyser.c    # Tokenization and diagnostic implementation
+└── test_program.c  # Sample C program for testing
 ```
 
 ## ⚙️ Build and Execution
