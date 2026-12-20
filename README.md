@@ -1,3 +1,4 @@
+![image](
 # 🔍 Lexical Analyser in C
 
 ## 📌 Overview
