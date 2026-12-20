@@ -1,4 +1,4 @@
-![image](
+![image](https://github.com/vinayphopare/Lexical-Analyser-C/blob/main/Gemini_Generated_Image_500b816274fa776f%20(1).png?raw=true)
 # 🔍 Lexical Analyser in C
 
 ## 📌 Overview
