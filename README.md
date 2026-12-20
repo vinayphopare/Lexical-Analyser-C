@@ -6,12 +6,12 @@ The Lexical Analyser is a modular command-line application developed in C that r
 
 ## ✨ Features
 
-### 1. 🔹 Input Validation
+### 1. Input Validation
 - Validates command-line arguments (`argc == 2`).
 - Accepts only files with the `.c` extension.
 - Displays usage instructions for invalid arguments and handles file-opening errors.
 
-### 2. 🔤 Lexical Tokenization
+### 2. Lexical Tokenization
 Identifies and classifies the following token types:
 
 - **Preprocessor Directives:** Lines beginning with `#`, such as `#include` and `#define`.
@@ -23,7 +23,7 @@ Identifies and classifies the following token types:
 - **Operators:** Single-character and multi-character operators, including arithmetic, relational, logical, assignment, and bitwise operators.
 - **Comment Handling:** Detects and ignores single-line (`//`) and multi-line (`/* ... */`) comments while maintaining accurate line counts.
 
-### 3. ⚠️ Static Analysis and Error Detection
+### 3. Static Analysis and Error Detection
 Reports potential syntax and structural issues after tokenization:
 
 - **Missing Semicolons:** Detects suspected missing semicolons and reports line numbers, excluding block headers such as `if`, `else`, `for`, `while`, `switch`, and `do`.
